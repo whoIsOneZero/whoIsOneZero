@@ -4,10 +4,10 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 
 - 🔭 **Currently researching:** Covert (low-probability-of-detection) communications, physical-layer security, and reconfigurable fluid antenna systems (FAS).
 - 🛠️ **Building:** Secure mobile and web applications, ML-driven security tools, and LLM-powered analytics platforms.
-- 🏆 **Highlight:** Global Top 100 Innovator — 2024 Google Developer Students' Challenge.
+- 🏆 **Highlight:** Global Top 100 Innovator: 2024 Google Developer Students' Challenge.
 - 📄 **Recent Publications:**
-  - *A Review of Practical Constraints in Reconfigurable Fluid Antenna Systems* — KIEES RSCC 2026
-  - *Low-Probability-of-Detection Transmission With Power-Domain Binary Embedding* — IEEE VTS APWCS 2026
+  - *A Review of Practical Constraints in Reconfigurable Fluid Antenna Systems*: KIEES RSCC 2026
+  - *Low-Probability-of-Detection Transmission With Power-Domain Binary Embedding*: IEEE VTS APWCS 2026
 
 ---
 
