@@ -1,17 +1,17 @@
-## Hi there! 👋
+## Hi there!
 
 I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Communication Systems Lab (CCSL)**, Hanbat National University (HBNU), pursuing an MSc. in Mobile Convergence Engineering. My work sits at the intersection of **next-generation wireless security (6G)**, **machine learning**, and **full-stack software engineering**.
 
-- 🔭 **Currently researching:** Covert (low-probability-of-detection) communications, physical-layer security, and reconfigurable fluid antenna systems (FAS).
-- 🛠️ **Building:** Secure mobile and web applications, ML-driven security tools, and LLM-powered analytics platforms.
-- 🏆 **Highlight:** Global Top 100 Innovator: 2024 Google Developer Students' Challenge.
-- 📄 **Recent Publications:**
+- **Currently researching:** Covert (low-probability-of-detection) communications, physical-layer security, and reconfigurable fluid antenna systems (FAS).
+- **Building:** Secure mobile and web applications and ML-driven security tools.
+- **Highlight:** Global Top 100 Innovator: 2024 Google Developer Students' Challenge.
+- **Recent Publications:**
   - *A Review of Practical Constraints in Reconfigurable Fluid Antenna Systems*: KIEES RSCC 2026
   - *Low-Probability-of-Detection Transmission With Power-Domain Binary Embedding*: IEEE VTS APWCS 2026
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 **Languages & Scientific Computing**  
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
@@ -40,14 +40,15 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 
 ---
 
-## 💬 Talk To Me About
+## Talk To Me About
 
 - **Wireless & Physical-Layer Security:** Covert communications, fluid antenna systems (FAS), and optimization for beyond-5G/6G networks.
-- **Cybersecurity & ML:** Malware analysis (Cuckoo Sandbox), ransomware detection, penetration testing, and adversarial AI.
-- **Full-Stack & Mobile Engineering:** Cross-platform apps with Flutter/Dart, Python backends (FastAPI/Django), and relational database design.
+- **Cybersecurity & ML:** Malware analysis (Cuckoo Sandbox), ransomware detection, penetration testing, network security.
+- **Full-Stack & Mobile Engineering:** Cross-platform apps with Flutter/Dart, Python backends (FastAPI/Django).
 
 ---
 
+<!--
 <p align="center">
     <img src="https://githubreadmestats-alpha.vercel.app/api?username=whoIsOneZero&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats"/>
 </p>
@@ -55,3 +56,4 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 <p align="center"> 
     <img src="https://githubreadmestats-alpha.vercel.app/api/top-langs/?username=whoIsOneZero&langs_count=13&hide=jupyter%20notebook,php,blade,cmake,scss,ruby,kotlin,mako,objective-c,m,swift&layout=compact&theme=vue-dark&hide_border=true" alt="Top Languages"/>
 </p>
+-->
