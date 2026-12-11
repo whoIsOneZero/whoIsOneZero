@@ -6,7 +6,7 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 - **Building:** Secure mobile and web applications and ML-driven security tools.
 - **Highlight:** Global Top 100 Innovator: 2024 Google Developer Students' Challenge.
 - **Recent Publications:**
-  - *A Review of Practical Constraints in Reconfigurable Fluid Antenna Systems*: KIEES RSCC 2026
+  <!-- - *A Review of Practical Constraints in Reconfigurable Fluid Antenna Systems*: KIEES RSCC 2026 -->
   - *Low-Probability-of-Detection Transmission With Power-Domain Binary Embedding*: IEEE VTS APWCS 2026
 
 ---
