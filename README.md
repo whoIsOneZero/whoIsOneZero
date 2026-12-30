@@ -48,7 +48,6 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 
 ---
 
-<!--
 <p align="center">
     <img src="https://githubreadmestats-alpha.vercel.app/api?username=whoIsOneZero&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats"/>
 </p>
@@ -56,4 +55,3 @@ I'm **Shallom Ezekiel**, a Graduate Research Assistant at the **Cognitive Commun
 <p align="center"> 
     <img src="https://githubreadmestats-alpha.vercel.app/api/top-langs/?username=whoIsOneZero&langs_count=13&hide=jupyter%20notebook,php,blade,cmake,scss,ruby,kotlin,mako,objective-c,m,swift&layout=compact&theme=vue-dark&hide_border=true" alt="Top Languages"/>
 </p>
--->
